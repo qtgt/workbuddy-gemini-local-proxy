@@ -3,6 +3,7 @@
 A lightweight local HTTP-to-SOCKS5 reverse proxy gateway designed specifically to connect **Tencent WorkBuddy** to the **Google Gemini Official API**.
 
 ## THIS IS NOT AN INTERNET OR WEB PROXY TOOL
+## 这不是一个网络代理工具
 
 Since WorkBuddy's custom model settings only support standard HTTP/HTTPS OpenAI-compatible protocols and cannot directly configure a local SOCKS5 proxy, this project runs a lightweight FastAPI server locally to seamlessly forward requests through your SOCKS5 proxy to Google's official endpoints.
 
